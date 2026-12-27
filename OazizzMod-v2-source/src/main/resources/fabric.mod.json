@@ -1,0 +1,2 @@
+{"schemaVersion":1,"id":"oazizz","version":"0.2.0","name":"Oazizz Visuals","environment":"client",
+"entrypoints":{"client":["oazizz.Oazizz"]},"depends":{"minecraft":"1.21.11","fabric-api":"*"}}
